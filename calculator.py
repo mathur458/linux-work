@@ -22,3 +22,15 @@ def add(a: Number, b: Number) -> Number:
     x = _validate_number(a, "a")
     y = _validate_number(b, "b")
     return x + y
+
+
+def subtract(a: Number, b: Number) -> Number:
+    """Return the difference (a - b) of two validated numbers."""
+    x = _validate_number(a, "a")
+    y = _validate_number(b, "b")
+    return x - y
+
+
+if __name__ == "__main__":
+    print(f"add(12, 8) = {add(12, 8)}")
+    print(f"subtract(12, 8) = {subtract(12, 8)}")
